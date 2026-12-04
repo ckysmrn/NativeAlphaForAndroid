@@ -1,9 +1,11 @@
 package com.cylonid.nativealpha;
 
+import org.junit.Ignore;
 import org.junit.runner.RunWith;
 import org.robolectric.RobolectricTestRunner;
 
 @RunWith(RobolectricTestRunner.class)
+@Ignore("Belum ada test aktif — semua method masih dikomentari, JUnit menolak class kosong")
 public class RoboTests {
 
 //    public void testShortcutHelper(String base_url, final String expected, final int result_index) {
